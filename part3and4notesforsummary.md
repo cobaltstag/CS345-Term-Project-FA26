@@ -1,0 +1,18 @@
+- used 3 fold stratified cross validation
+- tested 12 parameter combinations across 36 fits
+- selected models using macro f1 because 78 percent of reviews were positive
+- kept preprocessing inside the pipeline and the test set separate
+- best settings were c of 10 with balanced class weights and unigrams plus bigrams
+- saved completed fits so interrupted runs could resume
+- the original solver failed to converge at 10000 iterations
+- switched the selected model to the primal solver
+- all 3 verification folds converged without warnings
+- verified macro f1 was about 93 percent
+- the final model converged in 190 iterations
+- test accuracy improved from about 94 percent to 96 percent
+- test macro f1 improved from about 90 percent to 94 percent
+- negative review recall improved from about 81 percent to 90 percent
+- the tuned model correctly classified 1767 more test reviews
+- original search rankings remain uncertain because other candidates had convergence warnings
+- all final tables graphs and outputs are saved
+- nothing before part 3 changed
